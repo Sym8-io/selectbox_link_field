@@ -2,16 +2,15 @@
 <extension id="selectbox_link_field" status="released" xmlns="http://getsymphony.com/schemas/extension/1.0">
     <name>Select Box Link Field</name>
     <description>Linking two sections together</description>
-    <repo type="github">https://github.com/symphonycms/selectbox_link_field</repo>
-    <url type="discuss">https://getsymphony.com/discuss/thread/473/</url>
+    <repo type="github">https://github.com/Sym8-io/selectbox_link_field</repo>
     <types>
         <type>Field Types</type>
         <type>Relationship</type>
     </types>
     <authors>
         <author>
-            <name github="symphonycms" symphony="team">Symphony Team</name>
-            <website>https://getsymphony.com</website>
+            <name github="sym8-io">Sym8</name>
+            <website>https://sym8.io</website>
         </author>
     </authors>
     <releases>
